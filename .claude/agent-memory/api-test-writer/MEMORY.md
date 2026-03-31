@@ -1,4 +1,0 @@
-- [Jest scaffolding](jest-scaffolding.md) — Jest config lives in package.json; ts-jest with TS6 needs --legacy-peer-deps and "types":["node","jest"] override
-- [State isolation pattern](state-isolation.md) — In-memory route state (users array) isolated per describe block via jest.isolateModules + require('../app')
-- [AppError and errorHandler shape](apperror-shape.md) — AppError throws produce { error: message } JSON; 500s return "Internal Server Error" not the real message
-- [Supertest type pattern](supertest-types.md) — Use ReturnType<typeof supertest> not SuperTest<Test> to stay compatible with supertest v7+
